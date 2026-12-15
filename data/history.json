@@ -1303,5 +1303,14 @@
     "both": 716,
     "combined": 1222,
     "source": "massive"
+  },
+  {
+    "date": "2026-12-15",
+    "scanned": 5127,
+    "rule": 974,
+    "pca": 965,
+    "both": 713,
+    "combined": 1226,
+    "source": "massive"
   }
 ]
