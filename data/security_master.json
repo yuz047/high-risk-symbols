@@ -1,9 +1,9 @@
 {
-  "backfilled_at": "2026-12-01T18:22:23+00:00",
-  "count": 5136,
-  "detail_coverage": 4820,
-  "dropped_non_stock": 226,
-  "generated_at": "2026-12-01T18:22:23+00:00",
+  "backfilled_at": "2027-01-01T09:12:08+00:00",
+  "count": 5119,
+  "detail_coverage": 4774,
+  "dropped_non_stock": 222,
+  "generated_at": "2027-01-01T09:12:08+00:00",
   "refresh_policy": "monthly/static",
   "rows": [
     {
@@ -153,12 +153,36 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "Agassi Sports Entertainment Corp. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": 14011824,
+      "symbol": "AASE",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 1335866767.3600001,
       "name": "American Assets Trust, Inc. Common Stock",
       "num_employees": 238,
       "primary_exchange": "XNYS",
       "shares_out": 61390936,
       "symbol": "AAT",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Serapha Bio, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "AATD",
       "ticker_type": "CS"
     },
     {
@@ -686,6 +710,18 @@
       "primary_exchange": "XNAS",
       "shares_out": 2462250,
       "symbol": "ACON",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": 510038314.20000005,
+      "name": "abrdn Income Credit Strategies Fund",
+      "num_employees": null,
+      "primary_exchange": "XNYS",
+      "shares_out": 31367670,
+      "symbol": "ACP",
       "ticker_type": "CS"
     },
     {
@@ -1277,18 +1313,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 10462023649.71,
-      "name": "The AES Corporation Common Stock",
-      "num_employees": 8336,
-      "primary_exchange": "XNYS",
-      "shares_out": 713157713,
-      "symbol": "AES",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 2414424938.72,
       "name": "Atlas Energy Solutions Inc. Common Stock",
       "num_employees": 1511,
@@ -1354,18 +1378,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 83086083,
       "symbol": "AFG",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 126653280.0,
-      "name": "Aimei Health Technology Co., Ltd - Ordinary Share",
-      "num_employees": 2,
-      "primary_exchange": "XNAS",
-      "shares_out": 3166332,
-      "symbol": "AFJK",
       "ticker_type": "CS"
     },
     {
@@ -1529,8 +1541,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1965769825.6,
-      "name": "Agility Robotics, Inc. Common Stock",
-      "num_employees": null,
+      "name": "Agility Robotics, Inc. - Ordinary Shares",
       "primary_exchange": "XNAS",
       "shares_out": 242089880,
       "symbol": "AGLT",
@@ -1647,6 +1658,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": 177918511.68,
+      "name": "Ace Green Holdings, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": 32585808,
+      "symbol": "AGXI",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 2232205348.25,
       "name": "Agilysys, Inc. - Common Stock",
       "num_employees": 2413,
@@ -1701,18 +1724,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 75955396,
       "symbol": "AHRT",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 18781823.9,
-      "name": "Ashford Hospitality Trust Inc Common Stock",
-      "num_employees": 116,
-      "primary_exchange": "XNYS",
-      "shares_out": 6476491,
-      "symbol": "AHT",
       "ticker_type": "CS"
     },
     {
@@ -1898,7 +1909,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1799973051.24,
-      "name": "Albany International Corporation Common Stock",
+      "name": "Albany Innovative Materials, Inc. Class A Common Stock",
       "num_employees": 5700,
       "primary_exchange": "XNYS",
       "shares_out": 28354963,
@@ -2804,6 +2815,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "Ambros Therapeutics, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "AMBX",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 1199133036.39,
       "name": "AMC Entertainment Holdings, Inc. Class A Common Stock",
       "num_employees": 33311,
@@ -3438,7 +3461,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1422879070067.3,
-      "name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC - Class A Common Stock",
       "num_employees": 5300,
       "primary_exchange": "XNAS",
       "shares_out": 13366642274,
@@ -3479,6 +3502,18 @@
       "primary_exchange": "XNYS",
       "shares_out": 42541868,
       "symbol": "ANVS",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "American Ocean Minerals Corporation Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "AOMC",
       "ticker_type": "CS"
     },
     {
@@ -4560,8 +4595,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 414370050.0,
-      "name": "Aspen Neuroscience, Inc. Common Stock",
-      "num_employees": null,
+      "name": "Aspen Neuroscience, Inc. - Common Stock",
       "primary_exchange": "XNAS",
       "shares_out": 29078600,
       "symbol": "ASPE",
@@ -5431,6 +5465,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "Avere Therapeutics, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "AVRX",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 7309575978.315,
       "name": "Avnet, Inc. - Common Stock",
       "num_employees": 14869,
@@ -5504,8 +5550,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 552452814.0,
-      "name": "Avenzo Therapeutics, Inc. Common Stock",
-      "num_employees": null,
+      "name": "Avenzo Therapeutics, Inc. - Common Stock",
       "primary_exchange": "XNAS",
       "shares_out": 104236380,
       "symbol": "AVZO",
@@ -5617,6 +5662,18 @@
       "primary_exchange": "XASE",
       "shares_out": 6817717,
       "symbol": "AXIL",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Axiom Solutions International, Inc. Common Stock When Issued",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "AXMVV",
       "ticker_type": "CS"
     },
     {
@@ -5737,18 +5794,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 30315168,
       "symbol": "AYI",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 23398393.44,
-      "name": "Aytu BioPharma, Inc.  - Common Stock",
-      "num_employees": 83,
-      "primary_exchange": "XNAS",
-      "shares_out": 10733208,
-      "symbol": "AYTU",
       "ticker_type": "CS"
     },
     {
@@ -6282,8 +6327,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 830871033.3,
-      "name": "Bambusa Therapeutics, Inc. Common Stock",
-      "num_employees": null,
+      "name": "Bambusa Therapeutics, Inc. - Common stock",
       "primary_exchange": "XNAS",
       "shares_out": 50942430,
       "symbol": "BBTX",
@@ -6793,12 +6837,12 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 7123824866.34,
-      "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
+      "market_cap": 11202944138.0,
+      "name": "Brookfield Renewable Partners Inc.",
       "num_employees": 5870,
       "primary_exchange": "XNYS",
-      "shares_out": 182381589,
-      "symbol": "BEPC",
+      "shares_out": 302782274,
+      "symbol": "BEP",
       "ticker_type": "CS"
     },
     {
@@ -6870,18 +6914,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 40407065,
       "symbol": "BFH",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 1584462.1247999999,
-      "name": "BlueFlare, Inc. Common Stock",
-      "num_employees": 48,
-      "primary_exchange": "XNAS",
-      "shares_out": 97806304,
-      "symbol": "BFLR",
       "ticker_type": "CS"
     },
     {
@@ -7666,7 +7698,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 112258948.9567,
-      "name": "Blink Charging Co. - Common Stock",
+      "name": "Blink Energy Co. - Common Stock",
       "num_employees": 320,
       "primary_exchange": "XNAS",
       "shares_out": 143682259,
@@ -7904,7 +7936,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 102790072273.20001,
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "num_employees": 250000,
       "primary_exchange": "XNYS",
       "shares_out": 2233595660,
@@ -7993,18 +8025,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 1231433660,
       "symbol": "BNS",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 12538155616.8,
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
-      "num_employees": 4000,
-      "primary_exchange": "XNYS",
-      "shares_out": 272687160,
-      "symbol": "BNT",
       "ticker_type": "CS"
     },
     {
@@ -8100,18 +8120,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 60759992,
       "symbol": "BOKF",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 33022243.169999998,
-      "name": "Boundless Bio, Inc. - Common Stock",
-      "num_employees": 28,
-      "primary_exchange": "XNAS",
-      "shares_out": 22464111,
-      "symbol": "BOLD",
       "ticker_type": "CS"
     },
     {
@@ -8303,18 +8311,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 115658297,
       "symbol": "BR",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 45881206.61,
-      "name": "Bragg Gaming Group Inc. - Common Shares",
-      "num_employees": 500,
-      "primary_exchange": "XNAS",
-      "shares_out": 25631959,
-      "symbol": "BRAG",
       "ticker_type": "CS"
     },
     {
@@ -8525,7 +8521,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 2039744236.4399998,
-      "name": "Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",
+      "name": "Brightstar Lottery PLC",
       "num_employees": 5815,
       "primary_exchange": "XNYS",
       "shares_out": 184926948,
@@ -8987,18 +8983,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 8705678.0655,
-      "name": "Nuburu, Inc. Common Stock",
-      "num_employees": 9,
-      "primary_exchange": "XASE",
-      "shares_out": 9262345,
-      "symbol": "BURU",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 2331792301.2,
       "name": "First Busey Corporation - Common Stock",
       "num_employees": 1914,
@@ -9441,18 +9425,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 295555641.3,
-      "name": "Cable One, Inc. Common Stock",
-      "num_employees": 2592,
-      "primary_exchange": "XNYS",
-      "shares_out": 5672853,
-      "symbol": "CABO",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 10637062.02,
       "name": "Caring Brands, Inc. - Common Stock",
       "num_employees": 3,
@@ -9801,7 +9773,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 362243787.88,
-      "name": "Sempreon, Inc. Common Stock",
+      "name": "Sempreon, Inc. - Common Stock",
       "num_employees": 617,
       "primary_exchange": "XNAS",
       "shares_out": 21421868,
@@ -10275,18 +10247,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 15115000.0,
-      "name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "num_employees": 207,
-      "primary_exchange": "XNAS",
-      "shares_out": 30230000,
-      "symbol": "CCHH",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 39560007739.12,
       "name": "Crown Castle Inc. Common Stock",
       "num_employees": 4000,
@@ -10456,7 +10416,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1990267098.3999999,
-      "name": "Cadeler plc",
+      "name": "Cadeler plc Ordinary Shares",
       "num_employees": 1241,
       "primary_exchange": "XNYS",
       "shares_out": 355404839,
@@ -11232,18 +11192,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 4819820,
       "symbol": "CHMG",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 91481449.62,
-      "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
-      "num_employees": 14,
-      "primary_exchange": "XNYS",
-      "shares_out": 36739538,
-      "symbol": "CHMI",
       "ticker_type": "CS"
     },
     {
@@ -13541,18 +13489,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 19263270.080599997,
-      "name": "Curis, Inc. - Common Stock",
-      "num_employees": 24,
-      "primary_exchange": "XNAS",
-      "shares_out": 38978693,
-      "symbol": "CRIS",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 3870911065.7599998,
       "name": "Comstock Resources, Inc. Common Stock",
       "num_employees": 252,
@@ -13614,23 +13550,11 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 13747232.4228,
-      "name": "Skyline Builders Group Holding Limited Class A Ordinary Shares",
+      "name": "Skyline Builders Group Holding Limited - Class A Ordinary Shares",
       "num_employees": 73,
       "primary_exchange": "XNAS",
       "shares_out": 17942094,
       "symbol": "CRMN",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 97719836.5,
-      "name": "America's Car-Mart, Inc. - Common Stock",
-      "num_employees": 2300,
-      "primary_exchange": "XNAS",
-      "shares_out": 8302450,
-      "symbol": "CRMT",
       "ticker_type": "CS"
     },
     {
@@ -13953,18 +13877,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 16803148,
       "symbol": "CSR",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 67079525.5,
-      "name": "Caesarstone Ltd. - Ordinary Shares",
-      "num_employees": 1266,
-      "primary_exchange": "XNAS",
-      "shares_out": 34577075,
-      "symbol": "CSTE",
       "ticker_type": "CS"
     },
     {
@@ -15022,7 +14934,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 37721884.2,
-      "name": "Cizzle Brands Corporation Common Stock",
+      "name": "Cizzle Brands Corporation - Common Stock",
       "num_employees": 135,
       "primary_exchange": "XNAS",
       "shares_out": 12247365,
@@ -16410,18 +16322,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 4947235.89,
-      "name": "Dermata Therapeutics, Inc. - Common Stock",
-      "num_employees": 9,
-      "primary_exchange": "XNAS",
-      "shares_out": 4022143,
-      "symbol": "DRMA",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 12217703584.599998,
       "name": "Leonardo DRS, Inc. - Common Stock",
       "num_employees": 7300,
@@ -16476,18 +16376,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 62456974,
       "symbol": "DSGN",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 1250041164.8999999,
-      "name": "Distribution Solutions Group, Inc. - Common Stock",
-      "num_employees": 4300,
-      "primary_exchange": "XNAS",
-      "shares_out": 46195165,
-      "symbol": "DSGR",
       "ticker_type": "CS"
     },
     {
@@ -17489,7 +17377,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 3438435.3,
-      "name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "name": "Eshallgo International Inc - Class A Ordinary Shares",
       "num_employees": 147,
       "primary_exchange": "XNAS",
       "shares_out": 2022609,
@@ -17530,6 +17418,18 @@
       "primary_exchange": "XNYS",
       "shares_out": 18242921,
       "symbol": "EIG",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "EigenQ Holdings, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "EIGQ",
       "ticker_type": "CS"
     },
     {
@@ -17732,6 +17632,18 @@
       "primary_exchange": "XNAS",
       "shares_out": 3045272,
       "symbol": "ELPW",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": 243882131.46,
+      "name": "Elroy Air, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": 93084783,
+      "symbol": "ELRY",
       "ticker_type": "CS"
     },
     {
@@ -17983,6 +17895,18 @@
       "primary_exchange": "XNAS",
       "shares_out": 31253416,
       "symbol": "ENGS",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Expion Energy, Inc. Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": 1012498,
+      "symbol": "ENGY",
       "ticker_type": "CS"
     },
     {
@@ -19027,8 +18951,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 23545962.2864,
-      "name": "Everli Global Holdings Inc. Class A Common Stock",
-      "num_employees": null,
+      "name": "Everli Global Holdings - Class A Common Stock",
       "primary_exchange": "XNAS",
       "shares_out": 28286836,
       "symbol": "EVRL",
@@ -19444,6 +19367,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": 499932625.08,
+      "name": "abrdn Asia-Pacific Income Fund, Inc",
+      "num_employees": null,
+      "primary_exchange": "XASE",
+      "shares_out": 41282628,
+      "symbol": "FAX",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 32224671.492,
       "name": "First Breach Inc. - Common Stock",
       "primary_exchange": "XNAS",
@@ -19521,18 +19456,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 16161489,
       "symbol": "FBLA",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 5521449.9,
-      "name": "FibroBiologics, Inc. - Common Stock",
-      "num_employees": 15,
-      "primary_exchange": "XNAS",
-      "shares_out": 5208915,
-      "symbol": "FBLG",
       "ticker_type": "CS"
     },
     {
@@ -19824,6 +19747,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": 11308735.5,
+      "name": "Foodverse Holding Limited Class A Ordinary Shares",
+      "num_employees": 207,
+      "primary_exchange": "XNAS",
+      "shares_out": 7539157,
+      "symbol": "FDVS",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 95442702400.0,
       "name": "FedEx Corporation Common Stock",
       "num_employees": 880000,
@@ -20021,6 +19956,18 @@
       "primary_exchange": "XNAS",
       "shares_out": 56419247,
       "symbol": "FFIV",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "FFM",
       "ticker_type": "CS"
     },
     {
@@ -20432,6 +20379,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "Flex Ltd. Ex Distribution When Issued Ordinary Shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "FLEXV",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 5847916161.66,
       "name": "Flagstar Bank, N.A. Common Stock",
       "num_employees": 5631,
@@ -20684,7 +20643,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 169059845.1,
-      "name": "F & M Bank Corp.",
+      "name": "F&M Bank Corp. Common Stock",
       "num_employees": 173,
       "primary_exchange": "XASE",
       "shares_out": 3589381,
@@ -20725,6 +20684,18 @@
       "primary_exchange": "XNAS",
       "shares_out": 59215021,
       "symbol": "FMNB",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Formind Group Inc. Class A Ordinary Shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "FMND",
       "ticker_type": "CS"
     },
     {
@@ -21527,18 +21498,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 18685947.479999997,
-      "name": "Fathom Holdings Inc. - Common Stock",
-      "num_employees": 281,
-      "primary_exchange": "XNAS",
-      "shares_out": 32782364,
-      "symbol": "FTHM",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 28471302464.77,
       "name": "TechnipFMC plc Ordinary Share",
       "num_employees": 23089,
@@ -21675,18 +21634,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 54487294,
       "symbol": "FUL",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 450441249.96,
-      "name": "Fulcrum Therapeutics, Inc. - Common Stock",
-      "num_employees": 55,
-      "primary_exchange": "XNAS",
-      "shares_out": 66633321,
-      "symbol": "FULC",
       "ticker_type": "CS"
     },
     {
@@ -23059,6 +23006,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "GlobalTech Corporation Common Stock",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": 50712241,
+      "symbol": "GLTK",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 1622004825.6,
       "name": "Monte Rosa Therapeutics, Inc. - Common Stock",
       "num_employees": 161,
@@ -23531,18 +23490,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 295887387,
       "symbol": "GPK",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 67087474.99999999,
-      "name": "Granite Point Mortgage Trust Inc. Common Stock",
-      "num_employees": 28,
-      "primary_exchange": "XNYS",
-      "shares_out": 47919625,
-      "symbol": "GPMT",
       "ticker_type": "CS"
     },
     {
@@ -24148,7 +24095,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 113665437.92999999,
-      "name": "Guerrilla RF, Inc. Common Stock",
+      "name": "Guerrilla RF, Inc. - Common Stock",
       "num_employees": 50,
       "primary_exchange": "XNAS",
       "shares_out": 18128459,
@@ -24189,6 +24136,18 @@
       "primary_exchange": "XNYS",
       "shares_out": 43746699,
       "symbol": "GVA",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "Goodvision AI Holding Limited Class A Ordinary shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "GVAI",
       "ticker_type": "CS"
     },
     {
@@ -25446,18 +25405,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 22505185.9527,
-      "name": "Werewolf Therapeutics, Inc. - Common Stock",
-      "num_employees": 14,
-      "primary_exchange": "XNAS",
-      "shares_out": 48596817,
-      "symbol": "HOWL",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 4022220818.0,
       "name": "Helmerich & Payne, Inc. Common Stock",
       "num_employees": 15700,
@@ -25793,18 +25740,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 51477976.32,
-      "name": "High-Trend International Group - Class A Ordinary Shares",
-      "num_employees": 18,
-      "primary_exchange": "XNAS",
-      "shares_out": 9063024,
-      "symbol": "HTCO",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 4512098.45,
       "name": "Heartcore Enterprises, Inc. - Common Stock",
       "num_employees": 44,
@@ -25847,6 +25782,18 @@
       "primary_exchange": "XNYS",
       "shares_out": 58530197,
       "symbol": "HTH",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
+      "market_cap": null,
+      "name": "High-Trend International Group Class A Ordinary Shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "HTI",
       "ticker_type": "CS"
     },
     {
@@ -26273,7 +26220,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 6109740351.360001,
-      "name": "Bright Horizon Energy Corporation",
+      "name": "Bright Horizon Energy Corporation Common Stock",
       "num_employees": 2795,
       "primary_exchange": "XNYS",
       "shares_out": 76524804,
@@ -27660,18 +27607,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 536205492.24,
-      "name": "Innventure, Inc. - Common Stock",
-      "num_employees": 169,
-      "primary_exchange": "XNAS",
-      "shares_out": 84044748,
-      "symbol": "INV",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 1673982427.32,
       "name": "Innoviva, Inc. - Common Stock",
       "num_employees": 159,
@@ -27957,6 +27892,18 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
+      "market_cap": null,
+      "name": "Inflection Point Mach X Bleichroeder Corp. Class A Ordinary Shares",
+      "num_employees": null,
+      "primary_exchange": "XNAS",
+      "shares_out": null,
+      "symbol": "IPXX",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "country": "United States",
+      "delisted_utc": null,
       "market_cap": 7678978.4399999995,
       "name": "iQSTEL Inc. - Common Stock",
       "num_employees": 100,
@@ -27999,18 +27946,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 81395539,
       "symbol": "IRD",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 5303303639.04,
-      "name": "Iridium Communications Inc - Common Stock",
-      "num_employees": 975,
-      "primary_exchange": "XNAS",
-      "shares_out": 105727744,
-      "symbol": "IRDM",
       "ticker_type": "CS"
     },
     {
@@ -28329,8 +28264,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 251660000.0,
-      "name": "Ives Ultra AI Opportunities Inc.",
-      "num_employees": null,
+      "name": "Ives Ultra AI Opportunities Inc. Common Stock",
       "primary_exchange": "XNYS",
       "shares_out": 25000000,
       "symbol": "IVAI",
@@ -28542,18 +28476,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 10465985.200000001,
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "num_employees": 104,
-      "primary_exchange": "XNAS",
-      "shares_out": 19029064,
-      "symbol": "JBDI",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 856361656.5,
       "name": "JBG SMITH Properties Common Shares",
       "num_employees": 596,
@@ -28747,7 +28669,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 2719914.68,
-      "name": "707 Cayman Holdings Limited - Ordinary Shares",
+      "name": "707 Cayman Holdings Limited - Class A Ordinary Shares",
       "num_employees": 17,
       "primary_exchange": "XNAS",
       "shares_out": 1801268,
@@ -28843,8 +28765,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 5571386306.0,
-      "name": "Jersey Mike's Subs Inc.",
-      "num_employees": null,
+      "name": "Jersey Mike's Subs Inc. Class A Common Stock",
       "primary_exchange": "XNYS",
       "shares_out": 317638900,
       "symbol": "JMKE",
@@ -28944,6 +28865,14 @@
       "primary_exchange": "XNYS",
       "shares_out": 2679511418,
       "symbol": "JPM",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest",
+      "primary_exchange": "XNYS",
+      "symbol": "JRI",
       "ticker_type": "CS"
     },
     {
@@ -30112,7 +30041,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "Korsana Biosciences, Inc. - Common Stock",
+      "name": "Korsana Biosciences, Inc. - Ordinary Shares",
       "primary_exchange": "XNAS",
       "symbol": "KRSA",
       "ticker_type": "CS"
@@ -30425,18 +30354,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 425501249.71000004,
-      "name": "Standard BioTools Inc. - Common Stock",
-      "num_employees": 389,
-      "primary_exchange": "XNAS",
-      "shares_out": 390368119,
-      "symbol": "LAB",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 10196100.592,
       "name": "Lakewood-Amedex Biotherapeutics Inc. - Common Stock",
       "primary_exchange": "XNAS",
@@ -30609,17 +30526,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 64134406,
       "symbol": "LAW",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "name": "Robot Consulting Co., Ltd. - ADS",
-      "num_employees": 18,
-      "primary_exchange": "XNAS",
-      "shares_out": 45960000,
-      "symbol": "LAWR",
       "ticker_type": "CS"
     },
     {
@@ -31091,9 +30997,9 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 137274612.29999998,
-      "name": "Legacy Education Inc. Common Stock",
+      "name": "Legacy Education Inc. - Common Stock",
       "num_employees": 250,
-      "primary_exchange": "XASE",
+      "primary_exchange": "XNAS",
       "shares_out": 12652038,
       "symbol": "LGCY",
       "ticker_type": "CS"
@@ -31447,6 +31353,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "LIS Technologies Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "LIS",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 70861018000.0,
@@ -31779,18 +31693,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 13841938,
       "symbol": "LOBO",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 42401062.2,
-      "name": "Local Bounti Corporation Common Stock",
-      "num_employees": 286,
-      "primary_exchange": "XNYS",
-      "shares_out": 22796270,
-      "symbol": "LOCL",
       "ticker_type": "CS"
     },
     {
@@ -32355,18 +32257,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 662637325,
       "symbol": "LVS",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 294857035.2,
-      "name": "LiveWire Group, Inc. Common Stock",
-      "num_employees": 151,
-      "primary_exchange": "XNYS",
-      "shares_out": 204761830,
-      "symbol": "LVWR",
       "ticker_type": "CS"
     },
     {
@@ -34229,18 +34119,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 4663842417.19,
-      "name": "MarketAxess Holdings, Inc. - Common Stock",
-      "num_employees": 868,
-      "primary_exchange": "XNAS",
-      "shares_out": 35539453,
-      "symbol": "MKTX",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 5333344.61,
       "name": "MacKenzie Realty Capital, Inc. - Common Stock",
       "primary_exchange": "XNAS",
@@ -35635,6 +35513,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "Eos SENOLYTIX, Inc.  - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "MTXL",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 30876500757.0,
@@ -36035,7 +35921,15 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "Nuveen Quality Municipal Income Fund Common Stock",
+      "name": "National Capital Bancorp, Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "NACB",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "primary_exchange": "XNYS",
       "symbol": "NAD",
       "ticker_type": "CS"
@@ -36582,7 +36476,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "primary_exchange": "XNYS",
       "symbol": "NEA",
       "ticker_type": "CS"
@@ -36900,9 +36794,9 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 3641879096.2000003,
-      "name": "Novagold Resources Inc.",
+      "name": "NovaGold Corp Voting Common Stock",
       "num_employees": 12,
-      "primary_exchange": "XASE",
+      "primary_exchange": "XNYS",
       "shares_out": 438780614,
       "symbol": "NG",
       "ticker_type": "CS"
@@ -37108,7 +37002,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 446248.6158,
-      "name": "NewGenIvf Group Limited - Class A Ordinary Shares",
+      "name": "NewGen Global Limited - Class A Ordinary Shares",
       "num_employees": 87,
       "primary_exchange": "XNAS",
       "shares_out": 568542,
@@ -37232,6 +37126,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "Netlist, Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "NLST",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 15835294308.69,
@@ -37304,7 +37206,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+      "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
       "primary_exchange": "XNYS",
       "symbol": "NMI",
       "ticker_type": "CS"
@@ -37659,7 +37561,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "primary_exchange": "XNYS",
       "symbol": "NPCT",
       "ticker_type": "CS"
@@ -38065,6 +37967,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "Nth Cycle Holdings, Inc. Common Stock",
+      "primary_exchange": "XNYS",
+      "symbol": "NTH",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 133707519.03999999,
@@ -38419,7 +38329,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1438736999.49,
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc Ordinary Shares",
       "num_employees": 175,
       "primary_exchange": "XNYS",
       "shares_out": 61721879,
@@ -38822,18 +38732,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 25356913.919999998,
-      "name": "NextCure, Inc. - Common Stock",
-      "num_employees": 40,
-      "primary_exchange": "XNAS",
-      "shares_out": 3612096,
-      "symbol": "NXTC",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 3776473.03,
       "name": "Nexentis Technologies Inc. - Common Stock",
       "num_employees": 9,
@@ -38931,6 +38829,14 @@
       "primary_exchange": "XNAS",
       "shares_out": 144972579,
       "symbol": "OABI",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Oak Hill Bio Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "OAKH",
       "ticker_type": "CS"
     },
     {
@@ -39336,18 +39242,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 3521477559.42,
-      "name": "Organon & Co. Common Stock",
-      "num_employees": 10000,
-      "primary_exchange": "XNYS",
-      "shares_out": 262600862,
-      "symbol": "OGN",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 5130209447.42,
       "name": "ONE Gas, Inc. Common Stock",
       "num_employees": 4000,
@@ -39640,18 +39534,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 64431526.50000001,
-      "name": "Odyssey Marine Exploration, Inc. - Common Stock",
-      "num_employees": 12,
-      "primary_exchange": "XNAS",
-      "shares_out": 58574115,
-      "symbol": "OMEX",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 6214409908.08,
       "name": "OneMain Holdings, Inc. Common Stock",
       "num_employees": 9300,
@@ -39664,24 +39546,20 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 19150837.599,
-      "name": "Ohmyhome Limited - Class A Ordinary Shares",
-      "num_employees": 150,
-      "primary_exchange": "XNAS",
-      "shares_out": 23101131,
-      "symbol": "OMH",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 199933395.84,
       "name": "OMS Energy Technologies Inc. - Ordinary Shares",
       "num_employees": 592,
       "primary_exchange": "XNAS",
       "shares_out": 42448704,
       "symbol": "OMSE",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
+      "primary_exchange": "XNAS",
+      "symbol": "OMSW",
       "ticker_type": "CS"
     },
     {
@@ -40010,6 +39888,14 @@
       "name": "RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",
       "primary_exchange": "XNYS",
       "symbol": "OPP",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Opera Limited - Ordinary Shares",
+      "primary_exchange": "XNAS",
+      "symbol": "OPRA",
       "ticker_type": "CS"
     },
     {
@@ -41194,7 +41080,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1396865616.12,
-      "name": "Permian Basin Royalty Trust Common Stock",
+      "name": "PBT Land and Minerals, Inc. Class A Common Stock",
       "primary_exchange": "XNYS",
       "shares_out": 46608796,
       "symbol": "PBT",
@@ -42045,7 +41931,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 346032000.0,
-      "name": "Phoenix Asia Holdings Limited - Ordinary Shares",
+      "name": "Phoenix Asia Holdings Limited - Class A Ordinary Shares",
       "primary_exchange": "XNAS",
       "shares_out": 21600000,
       "symbol": "PHOE",
@@ -43662,18 +43548,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 936206616.12,
-      "name": "Personalis, Inc. - Common Stock",
-      "num_employees": 260,
-      "primary_exchange": "XNAS",
-      "shares_out": 104721098,
-      "symbol": "PSNL",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 2045267066.04,
       "name": "Polestar Automotive Holding UK Limited - Class A ADS",
       "num_employees": 1686,
@@ -43880,18 +43754,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 1253292013,
       "symbol": "PUK",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 4894061.9,
-      "name": "Pulmatrix, Inc. - Common Stock",
-      "num_employees": 2,
-      "primary_exchange": "XNAS",
-      "shares_out": 3652285,
-      "symbol": "PULM",
       "ticker_type": "CS"
     },
     {
@@ -44537,17 +44399,6 @@
     },
     {
       "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 94351745.72999999,
-      "name": "Research Alliance Corporation III - Class A Ordinary Shares",
-      "primary_exchange": "XNAS",
-      "shares_out": 9098529,
-      "symbol": "RACC",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
       "delisted_utc": null,
       "name": "Research Alliance Corporation IV - Class A Ordinary Shares",
       "primary_exchange": "XNAS",
@@ -44564,6 +44415,14 @@
       "primary_exchange": "XNYS",
       "shares_out": 176171170,
       "symbol": "RACE",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Research Alliance Corporation V - Ordinary Shares",
+      "primary_exchange": "XNAS",
+      "symbol": "RACV",
       "ticker_type": "CS"
     },
     {
@@ -45182,18 +45041,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 26503004.1386,
-      "name": "Research Frontiers Incorporated - Common Stock",
-      "num_employees": 5,
-      "primary_exchange": "XNAS",
-      "shares_out": 34867786,
-      "symbol": "REFR",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 14462815442.099998,
       "name": "Regency Centers Corporation - Common Stock",
       "num_employees": 507,
@@ -45736,6 +45583,14 @@
       "primary_exchange": "XNYS",
       "shares_out": 558306597,
       "symbol": "RITM",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "primary_exchange": "XNAS",
+      "symbol": "RITR",
       "ticker_type": "CS"
     },
     {
@@ -46400,18 +46255,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 100141836.08999999,
-      "name": "Rapid Micro Biosystems, Inc. - Class A Common Stock",
-      "num_employees": 171,
-      "primary_exchange": "XNAS",
-      "shares_out": 49821809,
-      "symbol": "RPID",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 13132769628.300001,
       "name": "RPM International Inc. Common Stock",
       "num_employees": 17778,
@@ -46907,18 +46750,6 @@
       "primary_exchange": "XASE",
       "shares_out": 169726306,
       "symbol": "RYDE",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 34456403.82,
-      "name": "Ruanyun Edai Technology Inc. - Ordinary shares",
-      "num_employees": 88,
-      "primary_exchange": "XNAS",
-      "shares_out": 36080004,
-      "symbol": "RYET",
       "ticker_type": "CS"
     },
     {
@@ -48683,7 +48514,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 6685569.722999999,
-      "name": "Silo Pharma, Inc. - Common Stock",
+      "name": "Silo Innovations, Inc. - Common Stock",
       "num_employees": 3,
       "primary_exchange": "XNAS",
       "shares_out": 16266593,
@@ -48732,18 +48563,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 336619936,
       "symbol": "SIRI",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 277592083.46,
-      "name": "SITE Centers Corp. Common Stock",
-      "num_employees": 155,
-      "primary_exchange": "XNYS",
-      "shares_out": 52474874,
-      "symbol": "SITC",
       "ticker_type": "CS"
     },
     {
@@ -48989,7 +48808,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "SL Science Holding Limited - Ordinary Shares",
+      "name": "SL Science Holding Limited - Class A Ordinary Shares",
       "primary_exchange": "XNAS",
       "symbol": "SLBT",
       "ticker_type": "CS"
@@ -49034,18 +48853,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 6266309.04,
-      "name": "Super League Enterprise, Inc. - Common Stock",
-      "num_employees": 34,
-      "primary_exchange": "XNAS",
-      "shares_out": 1502712,
-      "symbol": "SLE",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 40453672109.9,
       "name": "Sun Life Financial Inc. Common Stock",
       "num_employees": 68000,
@@ -49083,7 +48890,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 241772615.0,
-      "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
+      "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
       "num_employees": 28,
       "primary_exchange": "XNAS",
       "shares_out": 3245270,
@@ -49246,6 +49053,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "Slate Medicines, Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "SLTE",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 1511562613.44,
@@ -49350,14 +49165,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 58181937,
       "symbol": "SMG",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "delisted_utc": null,
-      "name": "ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B",
-      "primary_exchange": "ARCX",
-      "symbol": "SMHB",
       "ticker_type": "CS"
     },
     {
@@ -49477,18 +49284,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 93114501,
       "symbol": "SMTC",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 210129809.17,
-      "name": "Sanara MedTech Inc. - Common Stock",
-      "num_employees": 108,
-      "primary_exchange": "XNAS",
-      "shares_out": 9163969,
-      "symbol": "SMTI",
       "ticker_type": "CS"
     },
     {
@@ -50559,7 +50354,7 @@
     {
       "active": true,
       "delisted_utc": null,
-      "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest",
+      "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest",
       "primary_exchange": "XNYS",
       "symbol": "SRV",
       "ticker_type": "CS"
@@ -50696,18 +50491,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 23147346.16,
-      "name": "System1, Inc. Class A Common Stock",
-      "num_employees": 250,
-      "primary_exchange": "XNYS",
-      "shares_out": 8150474,
-      "symbol": "SST",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 592951545.96,
       "name": "Shutterstock, Inc. Common Stock",
       "num_employees": 1565,
@@ -50818,18 +50601,6 @@
       "primary_exchange": "XNYS",
       "shares_out": 98075025,
       "symbol": "STE",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 92077476.83999999,
-      "name": "Stem, Inc. Class A Common Stock",
-      "num_employees": 423,
-      "primary_exchange": "XNYS",
-      "shares_out": 8956953,
-      "symbol": "STEM",
       "ticker_type": "CS"
     },
     {
@@ -51323,6 +51094,14 @@
     },
     {
       "active": true,
+      "delisted_utc": null,
+      "name": "Superplanet, Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "SUPA",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 2772557472.17,
@@ -51756,7 +51535,7 @@
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 36016714034.56,
-      "name": "Sysco Corporation Common Stock",
+      "name": "Sysco Holdings Corporation Common Stock",
       "num_employees": 75000,
       "primary_exchange": "XNYS",
       "shares_out": 478182608,
@@ -52297,18 +52076,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 7510602985.47,
-      "name": "Bio-Techne Corp - Common Stock",
-      "num_employees": 3100,
-      "primary_exchange": "XNAS",
-      "shares_out": 156568751,
-      "symbol": "TECH",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 31925799702.149998,
       "name": "Teck Resources Ltd Ordinary Shares",
       "num_employees": 7429,
@@ -52583,30 +52350,6 @@
       "primary_exchange": "XASE",
       "shares_out": 29917952,
       "symbol": "TGEN",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 8027629.713,
-      "name": "The GrowHub Limited - Class A Ordinary Shares",
-      "num_employees": 7,
-      "primary_exchange": "XNAS",
-      "shares_out": 25299810,
-      "symbol": "TGHL",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 6853715.25,
-      "name": "Treasure Global Inc. - Common Stock",
-      "num_employees": 12,
-      "primary_exchange": "XNAS",
-      "shares_out": 1675725,
-      "symbol": "TGL",
       "ticker_type": "CS"
     },
     {
@@ -53089,6 +52832,14 @@
       "primary_exchange": "XNAS",
       "shares_out": 61416535,
       "symbol": "TLSI",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Talawar Tx Inc. - Common stock",
+      "primary_exchange": "XNAS",
+      "symbol": "TLWR",
       "ticker_type": "CS"
     },
     {
@@ -53774,6 +53525,14 @@
     {
       "active": true,
       "delisted_utc": null,
+      "name": "Treeline Biosciences, Inc.  - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "TRLN",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
       "name": "Trulieve Cannabis Corp. Subordinate Voting Shares",
       "primary_exchange": "XNYS",
       "symbol": "TRLV",
@@ -54108,6 +53867,14 @@
       "primary_exchange": "XNAS",
       "shares_out": 112824944,
       "symbol": "TSEM",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "Treasure Global Inc. - Common Stock",
+      "primary_exchange": "XNAS",
+      "symbol": "TSGB",
       "ticker_type": "CS"
     },
     {
@@ -54875,14 +54642,6 @@
     },
     {
       "active": true,
-      "delisted_utc": null,
-      "name": "ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",
-      "primary_exchange": "ARCX",
-      "symbol": "UCIB",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
       "country": "United States",
       "delisted_utc": null,
       "market_cap": 3920687665.9199996,
@@ -55383,18 +55142,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 647838,
       "symbol": "UPC",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 24148296.5024,
-      "name": "Upland Software, Inc. - Common Stock",
-      "num_employees": 760,
-      "primary_exchange": "XNAS",
-      "shares_out": 29363201,
-      "symbol": "UPLD",
       "ticker_type": "CS"
     },
     {
@@ -56895,18 +56642,6 @@
       "primary_exchange": "XNAS",
       "shares_out": 5207627,
       "symbol": "VRM",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
-      "market_cap": 3564979357.5,
-      "name": "Varonis Systems, Inc. - Common Stock",
-      "num_employees": 2658,
-      "primary_exchange": "XNAS",
-      "shares_out": 114814150,
-      "symbol": "VRNS",
       "ticker_type": "CS"
     },
     {
@@ -59206,18 +58941,6 @@
       "active": true,
       "country": "United States",
       "delisted_utc": null,
-      "market_cap": 6005106.45,
-      "name": "Expion Energy, Inc. - Common Stock",
-      "num_employees": 22,
-      "primary_exchange": "XNAS",
-      "shares_out": 11438298,
-      "symbol": "XPON",
-      "ticker_type": "CS"
-    },
-    {
-      "active": true,
-      "country": "United States",
-      "delisted_utc": null,
       "market_cap": 1802984999.7,
       "name": "Expro Ltd Ordinary Shares",
       "num_employees": 7000,
@@ -60149,6 +59872,14 @@
       "primary_exchange": "XNAS",
       "shares_out": 73573945,
       "symbol": "ZYME",
+      "ticker_type": "CS"
+    },
+    {
+      "active": true,
+      "delisted_utc": null,
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "primary_exchange": "XNAS",
+      "symbol": "ZYMX",
       "ticker_type": "CS"
     },
     {
