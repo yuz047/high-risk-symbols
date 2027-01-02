@@ -1,6 +1,6 @@
 {
-  "count": 5119,
-  "generated_at": "2027-01-01T07:36:56+00:00",
+  "count": 5111,
+  "generated_at": "2027-01-02T07:04:54+00:00",
   "refresh_policy": "daily/market",
   "rows": [
     {
@@ -88,11 +88,25 @@
       "symbol": "AARD"
     },
     {
+      "avg_volume": 123081.40427353847,
+      "close_price": 3.94,
+      "price_max_20d": 8.61,
+      "stats_days": 13,
+      "symbol": "AASE"
+    },
+    {
       "avg_volume": 473283.7582126,
       "close_price": 19.04,
       "price_max_20d": 20.53,
       "stats_days": 20,
       "symbol": "AAT"
+    },
+    {
+      "avg_volume": 68610.02158671428,
+      "close_price": 13.46,
+      "price_max_20d": 33.0,
+      "stats_days": 7,
+      "symbol": "AATD"
     },
     {
       "avg_volume": 297388.05633425,
@@ -401,6 +415,13 @@
       "price_max_20d": 1.87,
       "stats_days": 20,
       "symbol": "ACON"
+    },
+    {
+      "avg_volume": 280818.51998625003,
+      "close_price": 15.88,
+      "price_max_20d": 16.6301,
+      "stats_days": 20,
+      "symbol": "ACP"
     },
     {
       "avg_volume": 56588.33601094999,
@@ -788,13 +809,6 @@
       "symbol": "AFG"
     },
     {
-      "avg_volume": 6189.223533333333,
-      "close_price": 11.29,
-      "price_max_20d": 11.9,
-      "stats_days": 3,
-      "symbol": "AFJK"
-    },
-    {
       "avg_volume": 2319854.2772361008,
       "close_price": 116.69,
       "price_max_20d": 126.1485,
@@ -956,6 +970,13 @@
       "symbol": "AGX"
     },
     {
+      "avg_volume": 141685.6836939,
+      "close_price": 5.89,
+      "price_max_20d": 196.0,
+      "stats_days": 20,
+      "symbol": "AGXI"
+    },
+    {
       "avg_volume": 197478.81547105004,
       "close_price": 105.22,
       "price_max_20d": 121.11,
@@ -989,13 +1010,6 @@
       "price_max_20d": 6.43,
       "stats_days": 20,
       "symbol": "AHRT"
-    },
-    {
-      "avg_volume": 37837.4019335,
-      "close_price": 1.9,
-      "price_max_20d": 2.13,
-      "stats_days": 2,
-      "symbol": "AHT"
     },
     {
       "avg_volume": 9414833.296863653,
@@ -1635,6 +1649,13 @@
       "symbol": "AMBQ"
     },
     {
+      "avg_volume": 42987.84500833334,
+      "close_price": 14.15,
+      "price_max_20d": 16.88,
+      "stats_days": 3,
+      "symbol": "AMBX"
+    },
+    {
       "avg_volume": 23968413.764835097,
       "close_price": 3.63,
       "price_max_20d": 3.97,
@@ -2032,6 +2053,13 @@
       "price_max_20d": 2.08,
       "stats_days": 20,
       "symbol": "ANVS"
+    },
+    {
+      "avg_volume": 117824.51799419998,
+      "close_price": 15.01,
+      "price_max_20d": 15.21,
+      "stats_days": 15,
+      "symbol": "AOMC"
     },
     {
       "avg_volume": 225403.75039424998,
@@ -3175,6 +3203,13 @@
       "symbol": "AVR"
     },
     {
+      "avg_volume": 308023.08434430766,
+      "close_price": 23.0,
+      "price_max_20d": 29.0,
+      "stats_days": 13,
+      "symbol": "AVRX"
+    },
+    {
       "avg_volume": 977241.79592345,
       "close_price": 76.39,
       "price_max_20d": 79.705,
@@ -3287,6 +3322,13 @@
       "symbol": "AXIL"
     },
     {
+      "avg_volume": 297396.89147275,
+      "close_price": 55.25,
+      "price_max_20d": 70.0,
+      "stats_days": 4,
+      "symbol": "AXMVV"
+    },
+    {
       "avg_volume": 1436736.93656385,
       "close_price": 1.0,
       "price_max_20d": 2.6,
@@ -3355,13 +3397,6 @@
       "price_max_20d": 333.68,
       "stats_days": 20,
       "symbol": "AYI"
-    },
-    {
-      "avg_volume": 167266.0051429,
-      "close_price": 2.7,
-      "price_max_20d": 2.7,
-      "stats_days": 10,
-      "symbol": "AYTU"
     },
     {
       "avg_volume": 335732.1639932,
@@ -3973,11 +4008,11 @@
       "symbol": "BENF"
     },
     {
-      "avg_volume": 2362931.404610733,
-      "close_price": 35.88,
-      "price_max_20d": 37.21,
-      "stats_days": 15,
-      "symbol": "BEPC"
+      "avg_volume": 2068151.0994041003,
+      "close_price": 36.9,
+      "price_max_20d": 37.195,
+      "stats_days": 20,
+      "symbol": "BEP"
     },
     {
       "avg_volume": 122149.75670915,
@@ -4020,13 +4055,6 @@
       "price_max_20d": 91.32,
       "stats_days": 20,
       "symbol": "BFH"
-    },
-    {
-      "avg_volume": 572010004.3298513,
-      "close_price": 0.0067,
-      "price_max_20d": 0.0194,
-      "stats_days": 3,
-      "symbol": "BFLR"
     },
     {
       "avg_volume": 4409595.0185222,
@@ -4736,13 +4764,6 @@
       "symbol": "BOKF"
     },
     {
-      "avg_volume": 118883.22340423077,
-      "close_price": 12.933,
-      "price_max_20d": 84.6,
-      "stats_days": 13,
-      "symbol": "BOLD"
-    },
-    {
       "avg_volume": 13072.51847115,
       "close_price": 4.48,
       "price_max_20d": 5.9399,
@@ -4853,13 +4874,6 @@
       "price_max_20d": 199.9,
       "stats_days": 20,
       "symbol": "BR"
-    },
-    {
-      "avg_volume": 114168.63304206663,
-      "close_price": 0.4846,
-      "price_max_20d": 0.65,
-      "stats_days": 15,
-      "symbol": "BRAG"
     },
     {
       "avg_volume": 582804.6068744998,
@@ -5254,13 +5268,6 @@
       "symbol": "BURL"
     },
     {
-      "avg_volume": 10452794.079917831,
-      "close_price": 0.081,
-      "price_max_20d": 0.1508,
-      "stats_days": 6,
-      "symbol": "BURU"
-    },
-    {
       "avg_volume": 1018300.8674295498,
       "close_price": 24.56,
       "price_max_20d": 27.24,
@@ -5518,13 +5525,6 @@
       "price_max_20d": 1.21,
       "stats_days": 20,
       "symbol": "CABA"
-    },
-    {
-      "avg_volume": 5554044.911962667,
-      "close_price": 2.51,
-      "price_max_20d": 4.9,
-      "stats_days": 15,
-      "symbol": "CABO"
     },
     {
       "avg_volume": 122106.72598370002,
@@ -6008,13 +6008,6 @@
       "price_max_20d": 14.93,
       "stats_days": 20,
       "symbol": "CCG"
-    },
-    {
-      "avg_volume": 24394.587962,
-      "close_price": 1.92,
-      "price_max_20d": 2.0997,
-      "stats_days": 1,
-      "symbol": "CCHH"
     },
     {
       "avg_volume": 2734106.9040886,
@@ -6575,13 +6568,6 @@
       "price_max_20d": 77.48,
       "stats_days": 20,
       "symbol": "CHMG"
-    },
-    {
-      "avg_volume": 478803.8782471667,
-      "close_price": 2.18,
-      "price_max_20d": 2.24,
-      "stats_days": 12,
-      "symbol": "CHMI"
     },
     {
       "avg_volume": 6073.331732187499,
@@ -7928,13 +7914,6 @@
       "symbol": "CRI"
     },
     {
-      "avg_volume": 205225.00679438465,
-      "close_price": 0.7901,
-      "price_max_20d": 5.36,
-      "stats_days": 13,
-      "symbol": "CRIS"
-    },
-    {
       "avg_volume": 2735287.3392895497,
       "close_price": 10.5,
       "price_max_20d": 13.0417,
@@ -8164,13 +8143,6 @@
       "price_max_20d": 61.13,
       "stats_days": 20,
       "symbol": "CSR"
-    },
-    {
-      "avg_volume": 3663706.407183929,
-      "close_price": 0.069,
-      "price_max_20d": 1.42,
-      "stats_days": 14,
-      "symbol": "CSTE"
     },
     {
       "avg_volume": 305514.4440484,
@@ -9601,13 +9573,6 @@
       "symbol": "DRK"
     },
     {
-      "avg_volume": 14227233.067801625,
-      "close_price": 0.0969,
-      "price_max_20d": 0.487,
-      "stats_days": 8,
-      "symbol": "DRMA"
-    },
-    {
       "avg_volume": 1179595.5245557,
       "close_price": 37.17,
       "price_max_20d": 39.545,
@@ -10245,6 +10210,13 @@
       "symbol": "EIG"
     },
     {
+      "avg_volume": 395552.5901763334,
+      "close_price": 7.93,
+      "price_max_20d": 8.4954,
+      "stats_days": 3,
+      "symbol": "EIGQ"
+    },
+    {
       "avg_volume": 407995.02505709993,
       "close_price": 4.92,
       "price_max_20d": 6.46,
@@ -10362,6 +10334,13 @@
       "price_max_20d": 1.49,
       "stats_days": 20,
       "symbol": "ELPW"
+    },
+    {
+      "avg_volume": 265042.9618797,
+      "close_price": 3.0,
+      "price_max_20d": 12.2874,
+      "stats_days": 20,
+      "symbol": "ELRY"
     },
     {
       "avg_volume": 1490569.2496733002,
@@ -10509,6 +10488,13 @@
       "price_max_20d": 0.2787,
       "stats_days": 20,
       "symbol": "ENGS"
+    },
+    {
+      "avg_volume": 94157.22667171429,
+      "close_price": 1.08,
+      "price_max_20d": 1.481,
+      "stats_days": 7,
+      "symbol": "ENGY"
     },
     {
       "avg_volume": 50930.63770564999,
@@ -11365,6 +11351,13 @@
       "symbol": "FATN"
     },
     {
+      "avg_volume": 316747.29582585,
+      "close_price": 11.75,
+      "price_max_20d": 12.46,
+      "stats_days": 20,
+      "symbol": "FAX"
+    },
+    {
       "avg_volume": 254324.23647665,
       "close_price": 0.9748,
       "price_max_20d": 1.08,
@@ -11412,13 +11405,6 @@
       "price_max_20d": 16.64,
       "stats_days": 20,
       "symbol": "FBLA"
-    },
-    {
-      "avg_volume": 135653032.30043247,
-      "close_price": 0.0235,
-      "price_max_20d": 0.8048,
-      "stats_days": 17,
-      "symbol": "FBLG"
     },
     {
       "avg_volume": 239972.78732175002,
@@ -11589,6 +11575,13 @@
       "symbol": "FDUS"
     },
     {
+      "avg_volume": 32697.25650516666,
+      "close_price": 1.66,
+      "price_max_20d": 2.51,
+      "stats_days": 18,
+      "symbol": "FDVS"
+    },
+    {
       "avg_volume": 1289585.83239135,
       "close_price": 308.42,
       "price_max_20d": 327.0,
@@ -11706,6 +11699,13 @@
       "price_max_20d": 480.14,
       "stats_days": 20,
       "symbol": "FFIV"
+    },
+    {
+      "avg_volume": 91773.75095733334,
+      "close_price": 14.2,
+      "price_max_20d": 14.98,
+      "stats_days": 9,
+      "symbol": "FFM"
     },
     {
       "avg_volume": 1121121.55409525,
@@ -11946,6 +11946,13 @@
       "symbol": "FLEX"
     },
     {
+      "avg_volume": 81877.54533333333,
+      "close_price": 27.975,
+      "price_max_20d": 29.25,
+      "stats_days": 3,
+      "symbol": "FLEXV"
+    },
+    {
       "avg_volume": 7744722.297539699,
       "close_price": 9.2,
       "price_max_20d": 10.14,
@@ -12119,6 +12126,13 @@
       "price_max_20d": 14.38,
       "stats_days": 20,
       "symbol": "FMNB"
+    },
+    {
+      "avg_volume": 12032.588119615384,
+      "close_price": 5.75,
+      "price_max_20d": 9.84,
+      "stats_days": 13,
+      "symbol": "FMND"
     },
     {
       "avg_volume": 136054.47657474998,
@@ -12590,13 +12604,6 @@
       "symbol": "FTH"
     },
     {
-      "avg_volume": 15960972.9229135,
-      "close_price": 0.052,
-      "price_max_20d": 0.0718,
-      "stats_days": 2,
-      "symbol": "FTHM"
-    },
-    {
       "avg_volume": 3178125.0344960494,
       "close_price": 61.91,
       "price_max_20d": 63.6,
@@ -12679,13 +12686,6 @@
       "price_max_20d": 51.7999,
       "stats_days": 20,
       "symbol": "FUL"
-    },
-    {
-      "avg_volume": 89405.970861625,
-      "close_price": 116.1,
-      "price_max_20d": 118.2,
-      "stats_days": 8,
-      "symbol": "FULC"
     },
     {
       "avg_volume": 2173829.1064412002,
@@ -13493,6 +13493,13 @@
       "symbol": "GLSI"
     },
     {
+      "avg_volume": 86608.89776899999,
+      "close_price": 3.48,
+      "price_max_20d": 5.5,
+      "stats_days": 3,
+      "symbol": "GLTK"
+    },
+    {
       "avg_volume": 1647403.2514116,
       "close_price": 9.63,
       "price_max_20d": 11.78,
@@ -13771,13 +13778,6 @@
       "price_max_20d": 11.675,
       "stats_days": 20,
       "symbol": "GPK"
-    },
-    {
-      "avg_volume": 97190.915563,
-      "close_price": 1.75,
-      "price_max_20d": 1.9201,
-      "stats_days": 1,
-      "symbol": "GPMT"
     },
     {
       "avg_volume": 1790759.501652,
@@ -14156,6 +14156,13 @@
       "price_max_20d": 136.505,
       "stats_days": 20,
       "symbol": "GVA"
+    },
+    {
+      "avg_volume": 178539.31930935715,
+      "close_price": 5.05,
+      "price_max_20d": 7.675,
+      "stats_days": 14,
+      "symbol": "GVAI"
     },
     {
       "avg_volume": 1995824.9917129497,
@@ -14886,13 +14893,6 @@
       "symbol": "HOVR"
     },
     {
-      "avg_volume": 15428.954308529412,
-      "close_price": 15.7904,
-      "price_max_20d": 17.04,
-      "stats_days": 17,
-      "symbol": "HOWL"
-    },
-    {
       "avg_volume": 1011192.6388482498,
       "close_price": 35.86,
       "price_max_20d": 36.925,
@@ -15089,13 +15089,6 @@
       "symbol": "HTB"
     },
     {
-      "avg_volume": 36297.77551894117,
-      "close_price": 1.2,
-      "price_max_20d": 1.46,
-      "stats_days": 17,
-      "symbol": "HTCO"
-    },
-    {
       "avg_volume": 4505376.324148949,
       "close_price": 1.525,
       "price_max_20d": 2.8399,
@@ -15122,6 +15115,13 @@
       "price_max_20d": 35.03,
       "stats_days": 20,
       "symbol": "HTH"
+    },
+    {
+      "avg_volume": 40143.563876,
+      "close_price": 1.16,
+      "price_max_20d": 1.25,
+      "stats_days": 3,
+      "symbol": "HTI"
     },
     {
       "avg_volume": 631102.6183749998,
@@ -16181,13 +16181,6 @@
       "symbol": "INUV"
     },
     {
-      "avg_volume": 331612322.8849564,
-      "close_price": 0.092,
-      "price_max_20d": 0.3,
-      "stats_days": 6,
-      "symbol": "INV"
-    },
-    {
       "avg_volume": 821202.6589721001,
       "close_price": 18.2,
       "price_max_20d": 19.455,
@@ -16356,6 +16349,13 @@
       "symbol": "IPWR"
     },
     {
+      "avg_volume": 62643.65523175,
+      "close_price": 10.075,
+      "price_max_20d": 10.08,
+      "stats_days": 4,
+      "symbol": "IPXX"
+    },
+    {
       "avg_volume": 105077.14364295002,
       "close_price": 0.4881,
       "price_max_20d": 0.62,
@@ -16382,13 +16382,6 @@
       "price_max_20d": 6.53,
       "stats_days": 20,
       "symbol": "IRD"
-    },
-    {
-      "avg_volume": 2202440.8675044,
-      "close_price": 48.46,
-      "price_max_20d": 49.5,
-      "stats_days": 10,
-      "symbol": "IRDM"
     },
     {
       "avg_volume": 71322676.07854573,
@@ -16699,13 +16692,6 @@
       "symbol": "JAZZ"
     },
     {
-      "avg_volume": 69994.5054,
-      "close_price": 3.05,
-      "price_max_20d": 3.07,
-      "stats_days": 3,
-      "symbol": "JBDI"
-    },
-    {
       "avg_volume": 626593.9749282501,
       "close_price": 11.77,
       "price_max_20d": 13.155,
@@ -16935,6 +16921,13 @@
       "price_max_20d": 322.5056,
       "stats_days": 20,
       "symbol": "JPM"
+    },
+    {
+      "avg_volume": 182624.59891745,
+      "close_price": 10.64,
+      "price_max_20d": 11.44,
+      "stats_days": 20,
+      "symbol": "JRI"
     },
     {
       "avg_volume": 109340.8802795,
@@ -17819,13 +17812,6 @@
       "symbol": "L"
     },
     {
-      "avg_volume": 145573.52769324998,
-      "close_price": 21.68,
-      "price_max_20d": 23.205,
-      "stats_days": 4,
-      "symbol": "LAB"
-    },
-    {
       "avg_volume": 89493.80416829996,
       "close_price": 2.9,
       "price_max_20d": 4.3855,
@@ -18428,6 +18414,13 @@
       "symbol": "LIQT"
     },
     {
+      "avg_volume": 664224.7558524546,
+      "close_price": 9.66,
+      "price_max_20d": 16.85,
+      "stats_days": 11,
+      "symbol": "LIS"
+    },
+    {
       "avg_volume": 3378132.67422405,
       "close_price": 605.44,
       "price_max_20d": 705.3,
@@ -18622,13 +18615,6 @@
       "price_max_20d": 2.4,
       "stats_days": 20,
       "symbol": "LOBO"
-    },
-    {
-      "avg_volume": 27896.72616294444,
-      "close_price": 0.335,
-      "price_max_20d": 0.745,
-      "stats_days": 18,
-      "symbol": "LOCL"
     },
     {
       "avg_volume": 247794.47186619992,
@@ -18965,13 +18951,6 @@
       "price_max_20d": 38.04,
       "stats_days": 20,
       "symbol": "LVS"
-    },
-    {
-      "avg_volume": 25290141.87606154,
-      "close_price": 0.0831,
-      "price_max_20d": 2.4,
-      "stats_days": 13,
-      "symbol": "LVWR"
     },
     {
       "avg_volume": 1304570.0410463,
@@ -20094,13 +20073,6 @@
       "symbol": "MKTW"
     },
     {
-      "avg_volume": 807044.4491575453,
-      "close_price": 167.12,
-      "price_max_20d": 167.12,
-      "stats_days": 11,
-      "symbol": "MKTX"
-    },
-    {
       "avg_volume": 28571.90049509999,
       "close_price": 0.65,
       "price_max_20d": 1.0799,
@@ -20948,6 +20920,13 @@
       "symbol": "MTX"
     },
     {
+      "avg_volume": 20376.40726375,
+      "close_price": 11.2,
+      "price_max_20d": 13.565,
+      "stats_days": 4,
+      "symbol": "MTXL"
+    },
+    {
       "avg_volume": 1392903.8210922,
       "close_price": 185.94,
       "price_max_20d": 200.59,
@@ -21198,6 +21177,13 @@
       "price_max_20d": 9.575,
       "stats_days": 20,
       "symbol": "NAC"
+    },
+    {
+      "avg_volume": 41763.9492244375,
+      "close_price": 17.26,
+      "price_max_20d": 60.0,
+      "stats_days": 16,
+      "symbol": "NACB"
     },
     {
       "avg_volume": 3290784.5700604506,
@@ -21949,6 +21935,13 @@
       "symbol": "NLOP"
     },
     {
+      "avg_volume": 2808974.9879546,
+      "close_price": 6.48,
+      "price_max_20d": 6.85,
+      "stats_days": 20,
+      "symbol": "NLST"
+    },
+    {
       "avg_volume": 13627555.365178049,
       "close_price": 17.1,
       "price_max_20d": 18.25,
@@ -22474,6 +22467,13 @@
       "symbol": "NTGR"
     },
     {
+      "avg_volume": 307072.649178842,
+      "close_price": 2.94,
+      "price_max_20d": 12.34,
+      "stats_days": 19,
+      "symbol": "NTH"
+    },
+    {
       "avg_volume": 1260654.6653722501,
       "close_price": 3.27,
       "price_max_20d": 4.45,
@@ -22943,13 +22943,6 @@
       "symbol": "NXT"
     },
     {
-      "avg_volume": 13684.202887857144,
-      "close_price": 21.06,
-      "price_max_20d": 27.06,
-      "stats_days": 7,
-      "symbol": "NXTC"
-    },
-    {
       "avg_volume": 10527.960505649999,
       "close_price": 1.61,
       "price_max_20d": 2.49,
@@ -23011,6 +23004,13 @@
       "price_max_20d": 5.33,
       "stats_days": 20,
       "symbol": "OABI"
+    },
+    {
+      "avg_volume": 31680.9140712,
+      "close_price": 12.29,
+      "price_max_20d": 13.3899,
+      "stats_days": 5,
+      "symbol": "OAKH"
     },
     {
       "avg_volume": 7232036.4975331,
@@ -23258,13 +23258,6 @@
       "symbol": "OGI"
     },
     {
-      "avg_volume": 3799789.650015667,
-      "close_price": 13.94,
-      "price_max_20d": 13.97,
-      "stats_days": 6,
-      "symbol": "OGN"
-    },
-    {
       "avg_volume": 704712.2945223,
       "close_price": 83.25,
       "price_max_20d": 86.85,
@@ -23440,13 +23433,6 @@
       "symbol": "OMER"
     },
     {
-      "avg_volume": 55695.9306412,
-      "close_price": 12.7,
-      "price_max_20d": 13.86,
-      "stats_days": 5,
-      "symbol": "OMEX"
-    },
-    {
       "avg_volume": 1128359.3895069,
       "close_price": 53.26,
       "price_max_20d": 56.19,
@@ -23454,18 +23440,18 @@
       "symbol": "OMF"
     },
     {
-      "avg_volume": 10878998.141693333,
-      "close_price": 2.35,
-      "price_max_20d": 4.25,
-      "stats_days": 3,
-      "symbol": "OMH"
-    },
-    {
       "avg_volume": 21707.38768565,
       "close_price": 5.36,
       "price_max_20d": 5.45,
       "stats_days": 20,
       "symbol": "OMSE"
+    },
+    {
+      "avg_volume": 3390891.7518959413,
+      "close_price": 1.87,
+      "price_max_20d": 99.2,
+      "stats_days": 17,
+      "symbol": "OMSW"
     },
     {
       "avg_volume": 8340238.0112739485,
@@ -23669,6 +23655,13 @@
       "price_max_20d": 6.9218,
       "stats_days": 20,
       "symbol": "OPP"
+    },
+    {
+      "avg_volume": 411527.31510959996,
+      "close_price": 14.27,
+      "price_max_20d": 14.96,
+      "stats_days": 20,
+      "symbol": "OPRA"
     },
     {
       "avg_volume": 400125.70167785,
@@ -26002,13 +25995,6 @@
       "symbol": "PUK"
     },
     {
-      "avg_volume": 81979.46386399999,
-      "close_price": 1.378,
-      "price_max_20d": 1.56,
-      "stats_days": 16,
-      "symbol": "PULM"
-    },
-    {
       "avg_volume": 3840547.44604705,
       "close_price": 6.81,
       "price_max_20d": 7.32,
@@ -26415,13 +26401,6 @@
       "symbol": "RA"
     },
     {
-      "avg_volume": 163281.6781804666,
-      "close_price": 10.6,
-      "price_max_20d": 19.85,
-      "stats_days": 15,
-      "symbol": "RACC"
-    },
-    {
       "avg_volume": 7087.418105555556,
       "close_price": 10.875,
       "price_max_20d": 12.07,
@@ -26434,6 +26413,13 @@
       "price_max_20d": 417.6,
       "stats_days": 20,
       "symbol": "RACE"
+    },
+    {
+      "avg_volume": 13111.41031570588,
+      "close_price": 10.5,
+      "price_max_20d": 11.478,
+      "stats_days": 17,
+      "symbol": "RACV"
     },
     {
       "avg_volume": 360858.3289509,
@@ -26807,13 +26793,6 @@
       "symbol": "REFI"
     },
     {
-      "avg_volume": 3159615.2665653336,
-      "close_price": 0.1104,
-      "price_max_20d": 0.2545,
-      "stats_days": 6,
-      "symbol": "REFR"
-    },
-    {
       "avg_volume": 1685846.4958004497,
       "close_price": 71.9,
       "price_max_20d": 76.735,
@@ -27141,6 +27120,13 @@
       "price_max_20d": 8.7699,
       "stats_days": 20,
       "symbol": "RITM"
+    },
+    {
+      "avg_volume": 27935.29112535294,
+      "close_price": 2.88,
+      "price_max_20d": 9.15,
+      "stats_days": 17,
+      "symbol": "RITR"
     },
     {
       "avg_volume": 151313.51013635,
@@ -27549,13 +27535,6 @@
       "symbol": "RPGL"
     },
     {
-      "avg_volume": 824452.011333,
-      "close_price": 0.75,
-      "price_max_20d": 0.75,
-      "stats_days": 4,
-      "symbol": "RPID"
-    },
-    {
       "avg_volume": 1049775.2615239,
       "close_price": 98.04,
       "price_max_20d": 110.145,
@@ -27862,13 +27841,6 @@
       "price_max_20d": 52.5,
       "stats_days": 20,
       "symbol": "RYDE"
-    },
-    {
-      "avg_volume": 3790.325202142857,
-      "close_price": 9.9,
-      "price_max_20d": 13.197,
-      "stats_days": 7,
-      "symbol": "RYET"
     },
     {
       "avg_volume": 13887.146891200002,
@@ -28970,13 +28942,6 @@
       "symbol": "SIRI"
     },
     {
-      "avg_volume": 7186584.985195,
-      "close_price": 0.6368,
-      "price_max_20d": 0.6848,
-      "stats_days": 1,
-      "symbol": "SITC"
-    },
-    {
       "avg_volume": 585715.1634973502,
       "close_price": 108.82,
       "price_max_20d": 121.68,
@@ -29271,6 +29236,13 @@
       "symbol": "SLSR"
     },
     {
+      "avg_volume": 333026.2980003333,
+      "close_price": 7.64,
+      "price_max_20d": 11.0194,
+      "stats_days": 12,
+      "symbol": "SLTE"
+    },
+    {
       "avg_volume": 383090.14444445,
       "close_price": 35.7,
       "price_max_20d": 38.89,
@@ -29332,13 +29304,6 @@
       "price_max_20d": 61.0,
       "stats_days": 20,
       "symbol": "SMG"
-    },
-    {
-      "avg_volume": 60357.41812060001,
-      "close_price": 2.725,
-      "price_max_20d": 3.08,
-      "stats_days": 10,
-      "symbol": "SMHB"
     },
     {
       "avg_volume": 454452.9374361001,
@@ -29409,13 +29374,6 @@
       "price_max_20d": 128.66,
       "stats_days": 20,
       "symbol": "SMTC"
-    },
-    {
-      "avg_volume": 42226.838775187505,
-      "close_price": 34.54,
-      "price_max_20d": 34.84,
-      "stats_days": 16,
-      "symbol": "SMTI"
     },
     {
       "avg_volume": 58280.12789199998,
@@ -30209,13 +30167,6 @@
       "symbol": "STE"
     },
     {
-      "avg_volume": 1097051.7302882855,
-      "close_price": 0.7701,
-      "price_max_20d": 2.14,
-      "stats_days": 7,
-      "symbol": "STEM"
-    },
-    {
       "avg_volume": 968056.9303413503,
       "close_price": 38.65,
       "price_max_20d": 49.31,
@@ -30508,6 +30459,13 @@
       "price_max_20d": 7.03,
       "stats_days": 20,
       "symbol": "SUNS"
+    },
+    {
+      "avg_volume": 56423.40380185,
+      "close_price": 2.64,
+      "price_max_20d": 4.3,
+      "stats_days": 20,
+      "symbol": "SUPA"
     },
     {
       "avg_volume": 2355272.5512037,
@@ -31252,20 +31210,6 @@
       "symbol": "TGEN"
     },
     {
-      "avg_volume": 768312.1821558,
-      "close_price": 0.5207,
-      "price_max_20d": 1.68,
-      "stats_days": 5,
-      "symbol": "TGHL"
-    },
-    {
-      "avg_volume": 40050.545815,
-      "close_price": 4.03,
-      "price_max_20d": 4.54,
-      "stats_days": 2,
-      "symbol": "TGL"
-    },
-    {
       "avg_volume": 418392.7466573999,
       "close_price": 52.2,
       "price_max_20d": 59.9,
@@ -31544,6 +31488,13 @@
       "price_max_20d": 2.5946,
       "stats_days": 20,
       "symbol": "TLSI"
+    },
+    {
+      "avg_volume": 28130.527410875005,
+      "close_price": 10.34,
+      "price_max_20d": 11.85,
+      "stats_days": 16,
+      "symbol": "TLWR"
     },
     {
       "avg_volume": 404509.45212905004,
@@ -31959,6 +31910,13 @@
       "symbol": "TRIP"
     },
     {
+      "avg_volume": 213532.5640246875,
+      "close_price": 23.14,
+      "price_max_20d": 33.46,
+      "stats_days": 16,
+      "symbol": "TRLN"
+    },
+    {
       "avg_volume": 4246286.141752749,
       "close_price": 8.16,
       "price_max_20d": 11.07,
@@ -32160,6 +32118,13 @@
       "price_max_20d": 151.85,
       "stats_days": 20,
       "symbol": "TSEM"
+    },
+    {
+      "avg_volume": 72100.31673055555,
+      "close_price": 4.41,
+      "price_max_20d": 5.82,
+      "stats_days": 18,
+      "symbol": "TSGB"
     },
     {
       "avg_volume": 4122265.0347077996,
@@ -32617,13 +32582,6 @@
       "symbol": "UCB"
     },
     {
-      "avg_volume": 925.5916181818181,
-      "close_price": 33.215,
-      "price_max_20d": 35.7,
-      "stats_days": 11,
-      "symbol": "UCIB"
-    },
-    {
       "avg_volume": 916693.2428745998,
       "close_price": 34.45,
       "price_max_20d": 41.7,
@@ -32916,13 +32874,6 @@
       "price_max_20d": 1.6,
       "stats_days": 20,
       "symbol": "UPC"
-    },
-    {
-      "avg_volume": 173632.12052206253,
-      "close_price": 0.63,
-      "price_max_20d": 1.61,
-      "stats_days": 16,
-      "symbol": "UPLD"
     },
     {
       "avg_volume": 4272345.836161099,
@@ -33847,13 +33798,6 @@
       "price_max_20d": 5.47,
       "stats_days": 20,
       "symbol": "VRM"
-    },
-    {
-      "avg_volume": 5707289.676006501,
-      "close_price": 49.73,
-      "price_max_20d": 50.13,
-      "stats_days": 16,
-      "symbol": "VRNS"
     },
     {
       "avg_volume": 4372824.90751325,
@@ -35256,13 +35200,6 @@
       "symbol": "XPOF"
     },
     {
-      "avg_volume": 4827183.453608999,
-      "close_price": 1.64,
-      "price_max_20d": 2.94,
-      "stats_days": 13,
-      "symbol": "XPON"
-    },
-    {
       "avg_volume": 1832349.6614489504,
       "close_price": 10.44,
       "price_max_20d": 12.92,
@@ -35828,6 +35765,13 @@
       "price_max_20d": 29.88,
       "stats_days": 20,
       "symbol": "ZYME"
+    },
+    {
+      "avg_volume": 27064.772355411762,
+      "close_price": 2.18,
+      "price_max_20d": 2.79,
+      "stats_days": 17,
+      "symbol": "ZYMX"
     },
     {
       "avg_volume": 941558.7033697497,
